@@ -1,0 +1,20 @@
+/* Ссылка пропуска навигации: видна только при фокусе с клавиатуры. */
+.skip-link {
+  position: absolute;
+  left: 8px;
+  top: -60px;
+  z-index: 2000;
+  padding: 10px 16px;
+  font-weight: 700;
+  color: #1b2420;
+  background: #ffd166;
+  border-radius: 6px;
+}
+
+.skip-link:focus {
+  top: 8px;
+}
+
+main:focus {
+  outline: none;
+}

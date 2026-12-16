@@ -1,0 +1,14 @@
+/* Общие стили: MUI (CssBaseline) задаёт основу, здесь только мелочи. */
+img {
+  max-width: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
